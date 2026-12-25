@@ -1,4 +1,10 @@
-# Looskis Homebrew Tap
+<h1>
+  <a name="looskis-homebrew-tap"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/homebrew-tap-compact.jpg">
+    <img src="docs/brand/homebrew-tap.jpg" width="100%" alt="Homebrew tap — Install Looski tools on your Mac.">
+  </picture>
+</h1>
 
 Install a formula from the shared tap:
 
